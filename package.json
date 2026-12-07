@@ -1,0 +1,27 @@
+{
+  "name": "verilog-rtl-verifier",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js/TypeScript static Verilog/RTL error identifier, testbench checker, and cycle-accurate simulator.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "rtl-verify": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "lint": "node src/cli.ts lint"
+  },
+  "keywords": [
+    "verilog",
+    "systemverilog",
+    "rtl",
+    "linter",
+    "simulator",
+    "testbench",
+    "eda",
+    "typescript"
+  ],
+  "license": "MIT"
+}
