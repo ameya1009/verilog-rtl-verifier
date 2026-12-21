@@ -40,6 +40,10 @@ verilog-rtl-verifier/
 ├── package.json
 ├── tsconfig.json
 ├── README.md
+├── examples/
+│   ├── full_adder.v
+│   ├── full_adder_tb.v
+│   └── full_adder_vectors.json
 ├── src/
 │   ├── types.ts        # Shared AST, diagnostic, and simulation interfaces
 │   ├── lexer.ts        # Verilog/SV tokenizer with macro & location tracking
@@ -50,6 +54,7 @@ verilog-rtl-verifier/
 │   ├── testbench.ts    # Declarative JSON vector runner
 │   └── cli.ts          # CLI entrypoint (lint, sim, check)
 └── tests/
+    ├── examples.test.ts
     ├── lexerParser.test.ts
     ├── rules.test.ts
     └── simulator.test.ts
@@ -60,6 +65,10 @@ verilog-rtl-verifier/
 Requires Node.js `>= 24.0.0` (verified on Node.js `v26.14.0`).
 
 ```powershell
+# Run bundled example strict lint and vector simulation gate
+npm run lint
+npm run verify:examples
+
 # Lint RTL and .v testbenches
 node src/cli.ts lint path/to/design.v path/to/design_tb.v
 node src/cli.ts lint path/to/design.v --strict --json

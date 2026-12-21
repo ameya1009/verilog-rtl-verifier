@@ -11,7 +11,9 @@
   },
   "scripts": {
     "test": "node --test tests/*.test.ts",
-    "lint": "node src/cli.ts lint"
+    "lint": "node src/cli.ts lint examples/full_adder.v examples/full_adder_tb.v --strict",
+    "verify:examples": "node src/cli.ts check examples/full_adder.v --tb examples/full_adder_vectors.json --strict",
+    "cli": "node src/cli.ts"
   },
   "keywords": [
     "verilog",
